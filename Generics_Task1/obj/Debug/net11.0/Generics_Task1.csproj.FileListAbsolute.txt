@@ -1,0 +1,16 @@
+C:\Users\Sahak\RiderProjects\Generics_Task1\Generics_Task1\bin\Debug\net11.0\Generics_Task1.exe
+C:\Users\Sahak\RiderProjects\Generics_Task1\Generics_Task1\bin\Debug\net11.0\Generics_Task1.deps.json
+C:\Users\Sahak\RiderProjects\Generics_Task1\Generics_Task1\bin\Debug\net11.0\Generics_Task1.runtimeconfig.json
+C:\Users\Sahak\RiderProjects\Generics_Task1\Generics_Task1\bin\Debug\net11.0\Generics_Task1.runtimeconfig.dev.json
+C:\Users\Sahak\RiderProjects\Generics_Task1\Generics_Task1\bin\Debug\net11.0\Generics_Task1.dll
+C:\Users\Sahak\RiderProjects\Generics_Task1\Generics_Task1\bin\Debug\net11.0\Generics_Task1.pdb
+C:\Users\Sahak\RiderProjects\Generics_Task1\Generics_Task1\obj\Debug\net11.0\Generics_Task1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sahak\RiderProjects\Generics_Task1\Generics_Task1\obj\Debug\net11.0\Generics_Task1.AssemblyInfoInputs.cache
+C:\Users\Sahak\RiderProjects\Generics_Task1\Generics_Task1\obj\Debug\net11.0\Generics_Task1.AssemblyInfo.cs
+C:\Users\Sahak\RiderProjects\Generics_Task1\Generics_Task1\obj\Debug\net11.0\Generics_Task1.csproj.CoreCompileInputs.cache
+C:\Users\Sahak\RiderProjects\Generics_Task1\Generics_Task1\obj\Debug\net11.0\Generics_Task1.dll
+C:\Users\Sahak\RiderProjects\Generics_Task1\Generics_Task1\obj\Debug\net11.0\refint\Generics_Task1.dll
+C:\Users\Sahak\RiderProjects\Generics_Task1\Generics_Task1\obj\Debug\net11.0\Generics_Task1.pdb
+C:\Users\Sahak\RiderProjects\Generics_Task1\Generics_Task1\obj\Debug\net11.0\Generics_Task1.genruntimeconfig.cache
+C:\Users\Sahak\RiderProjects\Generics_Task1\Generics_Task1\obj\Debug\net11.0\ref\Generics_Task1.dll
+C:\Users\Sahak\RiderProjects\Generics_Task1\Generics_Task1\obj\Debug\net11.0\Generics.6E924341.Up2Date
